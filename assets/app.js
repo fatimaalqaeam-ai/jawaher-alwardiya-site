@@ -19,3 +19,7 @@ function setActiveNav(){const y=scrollY+150;document.querySelectorAll('.nav a[hr
 onScroll();
 
 document.querySelectorAll('.gallery-filters button').forEach(button=>button.addEventListener('click',()=>{const filter=button.dataset.filter;document.querySelectorAll('.gallery-filters button').forEach(b=>b.classList.toggle('active',b===button));document.querySelectorAll('.g-item').forEach(item=>item.classList.toggle('is-hidden',filter!=='all'&&item.dataset.kind!==filter));}));
+
+function visibleGalleryItems(){return items.filter(img=>!img.closest('.g-item').classList.contains('is-hidden'))}
+function showLb(i){const visible=visibleGalleryItems();if(!visible.length)return;cur=(i+visible.length)%visible.length;const img=visible[cur];lbImg.src=img.src;lbImg.alt=img.alt;lbCap.textContent=img.closest('.g-item').querySelector('figcaption').textContent}
+function openLb(i){const visible=visibleGalleryItems();const original=items[i];showLb(Math.max(0,visible.indexOf(original)));lb.classList.add('open');document.body.style.overflow='hidden'}
