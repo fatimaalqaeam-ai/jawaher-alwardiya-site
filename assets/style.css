@@ -111,7 +111,7 @@ body{background:var(--paper);color:var(--brown)}
 }
 .luxury-hero .hero-bg{
  z-index:0;
- background-image:url('/assets/renders/r1.jpg') !important;
+ background-image:url('renders/r1.jpg') !important;
  background-size:cover !important;
  background-position:center 56% !important;
  filter:saturate(.92) contrast(1.04) brightness(.94);
