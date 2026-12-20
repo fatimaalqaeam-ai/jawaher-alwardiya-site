@@ -1,149 +1,94 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>مجمع جواهر الوردية — قيد الإنشاء</title>
-<meta name="description" content="مجمع جواهر الوردية السكني، مشروع قيد الإنشاء. تابعوا تقدم العمل والتصاميم التوضيحية.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مجمع جواهر الوردية السكني</title>
+<meta name="description" content="اكتشف مجمع جواهر الوردية السكني، التصاميم التوضيحية، تفاصيل المشروع ومراحل تقدم العمل.">
+<meta name="theme-color" content="#F3EBDD">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-
+<div class="progress-indicator" aria-hidden="true"></div>
 <header class="site-header" id="top">
-  <a class="brand" href="#top" aria-label="جواهر الوردية">
-    <img class="logo" src="assets/brand/logo.png" alt="" aria-hidden="true">
-    <span class="brand-text"><b>JAWAHER</b><small>AL-WARDIYA</small></span>
-  </a>
-  <nav class="nav" id="nav">
-    <a href="#about">عن المجمع</a>
-    <a href="#progress">تقدم العمل</a>
-    <a href="#gallery">التصاميم</a>
-    <a href="#contact">تواصل</a>
-<a href="plan.html" class="plan-link">
-  عرض خطة العمل
-</a>  </nav>
-  <button class="burger" aria-label="القائمة" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+<a class="brand" href="#top" aria-label="جواهر الوردية"><img class="logo" src="assets/brand/logo.png" alt=""><span class="brand-text"><b>JAWAHER</b><small>AL-WARDIYA</small></span></a>
+<nav class="nav" id="nav" aria-label="القائمة الرئيسية">
+<a href="#about">عن المجمع</a><a href="#features">المميزات</a><a href="#units">الوحدات</a><a href="#progress">مراحل العمل</a><a href="#gallery">التصاميم</a><a href="#faq">الأسئلة</a><a href="#contact">تواصل</a>
+<a href="plan.html" class="plan-link">خطة العمل</a>
+</nav><button class="burger" aria-label="فتح القائمة" aria-controls="nav" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
 </header>
-
 <section class="hero">
-  <div class="hero-bg" style="background-image:url('assets/renders/r1.jpg')"></div>
-  <div class="hero-content">
-    <p class="eyebrow">مشروع قيد الإنشاء</p>
-    <h1>جواهر <span>الوردية</span></h1>
-    <p class="lead">مجمع سكني يجمع الهدوء والتفاصيل المدروسة، ونتابع معكم تقدم العمل خطوة بخطوة.</p>
-    <a class="btn" href="#progress">تابعوا تقدم العمل</a>
-<a href="owner.html" class="btn plan-btn">
-  الاطلاع على خطة العمل
-</a>
-  </div>
-  <p class="hero-note">الصور في هذا الموقع تصاميم توضيحية، وصور التقدم تُحدَّث أسبوعياً.</p>
+<div class="hero-bg" style="background-image:url('assets/renders/r1.jpg')"></div>
+<div class="hero-content"><p class="eyebrow">مشروع سكني · قيد الإنشاء</p><h1>جواهر <span>الوردية</span></h1>
+<p class="lead">مو مجرد بيت… مساحة تنبني حتى تصير جزءاً من حكايتكم. تعرّفوا على المشروع، وشاهدوا تفاصيله ومراحل تقدمه.</p>
+<a class="btn" href="#about">اكتشفوا المجمع</a><a class="btn secondary" href="#gallery">شاهدوا التصاميم</a></div>
+<a class="scroll-cue" href="#about"><i></i> اكتشف المزيد</a>
+<p class="hero-note">الصور المعروضة تصاميم توضيحية، ويُشار بوضوح إلى صور التقدم الحقيقية عند إضافتها.</p>
 </section>
 
-<div class="tabbar" role="tablist">
-  <button class="tabbtn on" role="tab" data-tab="site" onclick="showTab('site')">الموقع</button>
-  <button class="tabbtn" role="tab" data-tab="plan" onclick="showTab('plan')">خطة النشر والتصوير</button>
+<div class="tabbar" role="tablist" aria-label="اختيار محتوى الموقع">
+<button class="tabbtn on" role="tab" aria-selected="true" data-tab="site" onclick="showTab('site')">استكشف المجمع</button>
+<button class="tabbtn" role="tab" aria-selected="false" data-tab="plan" onclick="showTab('plan')">خطة النشر والتصوير</button>
 </div>
-
 <section id="plan" class="section plan-section hidden" role="tabpanel">
-  <div class="section-head">
-    <p class="eyebrow">خطة النشر</p>
-    <h2>ثلاث خطوات بسيطة</h2>
-  </div>
-  <div class="steps">
-    <div class="step"><h3>انشر</h3><ul><li>بوست واحد بالأسبوع على الأقل</li><li>ريلز واحد كل أسبوعين</li><li>ستوري يومياً عن تقدم العمل</li></ul></div>
-    <div class="step"><h3>وثّق</h3><ul><li>صور من نفس الزوايا كل أسبوع</li><li>كل صورة مكتوب عليها: حقيقية أو توضيحية</li></ul></div>
-    <div class="step"><h3>تابع</h3><ul><li>مراجعة شهرية للمشاهدات والتواصل</li><li>تحديث الموقع بصور التقدم</li></ul></div>
-  </div>
-  <div class="chan">
-    <span>إنستغرام</span><span>تيك توك</span><span>فيسبوك</span><span>خرائط جوجل</span><span>الموقع الإلكتروني</span>
-  </div>
-
-  <div class="section-head" style="margin-top:70px">
-    <p class="eyebrow">التصوير الشهري</p>
-    <h2>خطة يناير 2027</h2>
-  </div>
-  <div class="weeks">
-    <div class="week-card"><b>الأسبوع 1</b><h3>خط الأساس</h3><p>تحديد نقاط التصوير الثابتة، وصور أساس لكل منطقة.</p></div>
-    <div class="week-card"><b>الأسبوع 2</b><h3>متابعة الهيكل</h3><p>صور من نفس النقاط، وفيديو قصير لتقدم العمل.</p></div>
-    <div class="week-card"><b>الأسبوع 3</b><h3>الواجهات</h3><p>صور الواجهات والبوابات، ومقارنة مع الأسبوع الأول.</p></div>
-    <div class="week-card"><b>الأسبوع 4</b><h3>المراجعة</h3><p>ترتيب صور الشهر، ومراجعة الإدارة، وتحديث الجدول.</p></div>
-  </div>
+<div class="section-head"><p class="eyebrow">خطة النشر</p><h2>حضور مستمر… ومحتوى يوثّق الواقع</h2><p>خطة واضحة لتقديم المشروع للجمهور، وتوثيق تقدم العمل بصرياً.</p></div>
+<div class="steps"><div class="step"><h3>انشر</h3><ul><li>بوست واحد بالأسبوع على الأقل</li><li>ريلز واحد كل أسبوعين</li><li>ستوري يومياً عن تقدم العمل</li></ul></div><div class="step"><h3>وثّق</h3><ul><li>صور من نفس الزوايا كل أسبوع</li><li>تمييز الصور الحقيقية عن التصاميم</li><li>لقطات فيديو قصيرة لتطور الموقع</li></ul></div><div class="step"><h3>تابع</h3><ul><li>مراجعة شهرية للمشاهدات والتواصل</li><li>تحديث الموقع بصور التقدم</li><li>تطوير المحتوى حسب النتائج</li></ul></div></div>
+<div class="chan"><span>إنستغرام</span><span>تيك توك</span><span>فيسبوك</span><span>خرائط جوجل</span><span>الموقع الإلكتروني</span></div>
+<div class="section-head" style="margin-top:65px"><p class="eyebrow">التصوير الشهري</p><h2>جدول تصوير منظم</h2></div>
+<div class="weeks"><div class="week-card"><b>الأسبوع 1</b><h3>خط الأساس</h3><p>تحديد نقاط التصوير الثابتة وتوثيق حالة الموقع.</p></div><div class="week-card"><b>الأسبوع 2</b><h3>متابعة الهيكل</h3><p>صور مقارنة من نفس النقاط وفيديو قصير للتقدم.</p></div><div class="week-card"><b>الأسبوع 3</b><h3>تفاصيل الواجهات</h3><p>لقطات للواجهات والمداخل والتفاصيل المعمارية.</p></div><div class="week-card"><b>الأسبوع 4</b><h3>المراجعة</h3><p>ترتيب صور الشهر ومراجعة المحتوى وتحديث الخطة.</p></div></div>
 </section>
 
+<main id="site-content">
 <section id="about" class="section site-part">
-  <div class="section-head">
-    <p class="eyebrow">عن المجمع</p>
-    <h2>مكان يُبنى بعناية</h2>
-  </div>
-  <div class="cards">
-    <article class="card reveal"><span class="num">01</span><h3>تصميم معماري حديث</h3><p>واجهات بيضاء وكريمية، وخطوط نظيفة تعكس الهدوء والخصوصية.</p></article>
-    <article class="card reveal"><span class="num">02</span><h3>مساحات خضراء</h3><p>حدائق ونباتات مختارة تحيط بالمداخل والممرات، وتعطي كل بيت طابعه.</p></article>
-    <article class="card reveal"><span class="num">03</span><h3>مرافق للعائلة</h3><p>ملاعب ومساحات للأطفال وأماكن للتجمع، قريبة من البيوت.</p></article>
-  </div>
-  <p class="note">التفاصيل النهائية للمساحات والمرافق تُعلن عند اكتمال المراحل الرسمية.</p>
+<div class="intro-grid"><div class="reveal"><p class="eyebrow">عن جواهر الوردية</p><div class="section-head"><h2>تفاصيل تنبني حتى تصنع فرقاً</h2><p>نقدّم لكم نظرة أوضح على المشروع من خلال تصاميمه ومراحله، مع متابعة مستمرة لما يتحقق على أرض الواقع.</p></div>
+<div class="feature-list"><div class="feature"><span class="feature-mark">01</span><div><b>رؤية معمارية متناسقة</b><p>واجهات بخطوط هادئة وألوان كريمية ورمليّة.</p></div></div><div class="feature"><span class="feature-mark">02</span><div><b>تفاصيل تهم العائلة</b><p>عرض واضح للمداخل والفراغات والتصاميم المحيطة.</p></div></div><div class="feature"><span class="feature-mark">03</span><div><b>متابعة شفافة</b><p>فصل واضح بين الصور التوضيحية وصور تقدم العمل الحقيقية.</p></div></div></div></div>
+<div class="intro-image reveal"><img src="assets/renders/r2.jpg" alt="تصميم توضيحي لشارع مجمع جواهر الوردية"></div></div>
+<div class="stats reveal"><div class="stat"><b>01</b><span>مشروع واحد برؤية متكاملة</span></div><div class="stat"><b>∞</b><span>تفاصيل تستحق الاكتشاف</span></div><div class="stat"><b>04</b><span>مراحل رئيسية لمتابعة العمل</span></div></div>
+</section>
+
+<section id="features" class="section alt site-part">
+<div class="section-head reveal"><p class="eyebrow">ما الذي يميز المشروع؟</p><h2>صورة أوضح عن أسلوب الحياة</h2><p>نستعرض الملامح التصميمية للمشروع كما تظهر في المواد التوضيحية المتاحة.</p></div>
+<div class="cards"><article class="card reveal"><span class="num">01</span><h3>تصميم معماري حديث</h3><p>واجهات متناسقة وتفاصيل خارجية بخطوط نظيفة وألوان هادئة.</p></article><article class="card reveal"><span class="num">02</span><h3>خصوصية وتنظيم</h3><p>تخطيط بصري واضح للمداخل والبيوت والمساحات المحيطة.</p></article><article class="card reveal"><span class="num">03</span><h3>مساحات خارجية</h3><p>تصورات للممرات والمساحات الخضراء والمناطق المشتركة.</p></article></div>
+</section>
+
+<section id="units" class="section site-part">
+<div class="section-head reveal"><p class="eyebrow">تفاصيل التصميم</p><h2>اكتشفوا زوايا المشروع</h2><p>مجموعة من المشاهد التوضيحية التي تساعدكم على تكوين تصور عن العمارة والتفاصيل.</p></div>
+<div class="unit-grid"><article class="unit reveal"><img src="assets/renders/r1.jpg" alt="الشارع الرئيسي في تصميم المجمع"><div class="unit-body"><h3>المشهد العام</h3><p>نظرة على تكوين الشارع والواجهات وتناسق البيوت.</p><span class="unit-tag">تصميم توضيحي</span></div></article><article class="unit reveal"><img src="assets/renders/r4.jpg" alt="واجهات البيوت في التصميم"><div class="unit-body"><h3>الواجهات الخارجية</h3><p>تفاصيل المواد والألوان والبوابات ضمن الرؤية المعمارية.</p><span class="unit-tag">تصميم توضيحي</span></div></article><article class="unit reveal"><img src="assets/renders/r5.jpg" alt="تفاصيل مدخل المنزل"><div class="unit-body"><h3>تفاصيل المداخل</h3><p>لقطات أقرب للتفاصيل المعمارية عند مداخل البيوت.</p><span class="unit-tag">تصميم توضيحي</span></div></article></div>
 </section>
 
 <section id="progress" class="section alt site-part">
-  <div class="section-head">
-    <p class="eyebrow">تقدم العمل</p>
-    <h2>من الأساس إلى التشطيب</h2>
-  </div>
-  <div class="timeline">
-    <div class="tl-step"><span class="dot"></span><h3>الأساسات والهيكل</h3><p>صب الأساسات ورفع الأعمدة والجدران.</p><span class="status s-now">جاري العمل</span></div>
-    <div class="tl-step"><span class="dot"></span><h3>الواجهات والتشطيب</h3><p>الجدران الخارجية والنوافذ والبوابات.</p><span class="status s-next">قادم</span></div>
-    <div class="tl-step"><span class="dot"></span><h3>البنية التحتية</h3><p>الشوارع والأرصفة والإنارة والتصريف.</p><span class="status s-next">قادم</span></div>
-    <div class="tl-step"><span class="dot"></span><h3>الحدائق والمرافق</h3><p>المسطحات الخضراء والملاعب ومداخل المجمع.</p><span class="status s-next">قادم</span></div>
-  </div>
-  <div class="real-photos">
-    <div class="photo-slot"><span>صورة من الموقع · الأسبوع الحالي</span></div>
-    <div class="photo-slot"><span>صورة من الموقع · مقارنة مع الأسبوع السابق</span></div>
-    <div class="photo-slot"><span>صورة من الموقع · الواجهات</span></div>
-  </div>
-  <p class="note">هذه المساحات للصور الحقيقية من الموقع، وتُضاف أسبوعياً.</p>
+<div class="section-head reveal"><p class="eyebrow">تقدم العمل</p><h2>كل مرحلة تقرّب الصورة</h2><p>تابعوا المراحل الرئيسية للمشروع. يتم تحديث الحالة وفق المعلومات والصور المعتمدة من إدارة الموقع.</p></div>
+<div class="timeline"><article class="phase reveal"><h3>الأساسات والهيكل</h3><p>أعمال الأساسات والعناصر الإنشائية وفق مراحل التنفيذ.</p><small>تُحدّث الحالة من الإدارة</small></article><article class="phase reveal"><h3>الواجهات والتشطيب</h3><p>الأعمال الخارجية وتفاصيل النوافذ والبوابات والتشطيبات.</p><small>مرحلة لاحقة</small></article><article class="phase reveal"><h3>البنية التحتية</h3><p>الشوارع والأرصفة والإنارة وشبكات الخدمات.</p><small>مرحلة لاحقة</small></article><article class="phase reveal"><h3>المرافق والمساحات</h3><p>تنسيق المساحات الخارجية والمناطق المشتركة.</p><small>مرحلة لاحقة</small></article></div>
+<div class="real-photos"><div class="photo-slot">تُضاف هنا صورة حقيقية من الموقع مع تاريخ التصوير</div><div class="photo-slot">صورة مقارنة من نقطة تصوير ثابتة</div><div class="photo-slot">صورة حديثة لتفاصيل التنفيذ</div></div><p class="note">لا تُعرض هذه المساحات على أنها صور فعلية قبل رفع الصور المعتمدة من الموقع.</p>
+</section>
+
+<section class="section site-part" id="payment">
+<div class="section-head reveal"><p class="eyebrow">آلية التسديد</p><h2>خيارات تسديد واضحة</h2><p>تُعرض طريقة التسديد المتاحة دون الإيحاء بوجود تفاصيل أو شروط غير معتمدة.</p></div>
+<div class="payment-grid"><article class="payment-card reveal"><h3>نقداً</h3><p>إمكانية التسديد نقداً وفق التفاصيل والإجراءات المعتمدة لدى إدارة المشروع.</p></article><article class="payment-card reveal"><h3>على دفعات</h3><p>إمكانية التسديد على دفعات، وتُوضّح تفاصيلها وجدولها عند التواصل مع الإدارة.</p></article></div>
 </section>
 
 <section id="gallery" class="section site-part">
-  <div class="section-head">
-    <p class="eyebrow">التصاميم</p>
-    <h2>تصورات توضيحية للمجمع</h2>
-  </div>
-  <div class="gallery">
-    <figure class="g-item" onclick="openLb(0)"><img src="assets/renders/r1.jpg" alt="تصور توضيحي لشارع المجمع"><figcaption>تصور توضيحي · الشارع الرئيسي</figcaption></figure>
-    <figure class="g-item" onclick="openLb(1)"><img src="assets/renders/r2.jpg" alt="تصور توضيحي للشارع في الصباح"><figcaption>تصور توضيحي · صباحاً</figcaption></figure>
-    <figure class="g-item" onclick="openLb(2)"><img src="assets/renders/r3.jpg" alt="تصور توضيحي للمرافق"><figcaption>تصور توضيحي · المرافق</figcaption></figure>
-    <figure class="g-item" onclick="openLb(3)"><img src="assets/renders/r4.jpg" alt="تصور توضيحي للواجهات"><figcaption>تصور توضيحي · الواجهات</figcaption></figure>
-    <figure class="g-item" onclick="openLb(4)"><img src="assets/renders/r5.jpg" alt="تصور توضيحي لمدخل بيت"><figcaption>تصور توضيحي · تفاصيل المدخل</figcaption></figure>
-    <figure class="g-item" onclick="openLb(5)"><img src="assets/renders/r6.jpg" alt="تصور توضيحي لسطح بيت"><figcaption>تصور توضيحي · السطح</figcaption></figure>
-  </div>
+<div class="section-head reveal"><p class="eyebrow">معرض التصاميم</p><h2>شاهدوا المشروع من زوايا مختلفة</h2><p>اضغطوا على أي صورة لتكبيرها، ويمكنكم التنقل بين المشاهد.</p></div>
+<div class="gallery"><figure class="g-item reveal" onclick="openLb(0)"><img src="assets/renders/r1.jpg" alt="تصور توضيحي للشارع الرئيسي"><figcaption>الشارع الرئيسي</figcaption></figure><figure class="g-item reveal" onclick="openLb(1)"><img src="assets/renders/r2.jpg" alt="تصور توضيحي للشارع صباحاً"><figcaption>المشهد الصباحي</figcaption></figure><figure class="g-item reveal" onclick="openLb(2)"><img src="assets/renders/r3.jpg" alt="تصور توضيحي للمرافق"><figcaption>المرافق والمساحات</figcaption></figure><figure class="g-item reveal" onclick="openLb(3)"><img src="assets/renders/r4.jpg" alt="تصور توضيحي للواجهات"><figcaption>الواجهات الخارجية</figcaption></figure><figure class="g-item reveal" onclick="openLb(4)"><img src="assets/renders/r5.jpg" alt="تصور توضيحي لمدخل بيت"><figcaption>تفاصيل المدخل</figcaption></figure><figure class="g-item reveal" onclick="openLb(5)"><img src="assets/renders/r6.jpg" alt="تصور توضيحي لسطح بيت"><figcaption>مساحة السطح</figcaption></figure></div>
 </section>
 
-<section id="contact" class="section alt site-part">
-  <div class="section-head">
-    <p class="eyebrow">تواصل</p>
-    <h2>نسعد بتواصلكم</h2>
-  </div>
-  <div class="contact-box">
-    <p>للاستفسار عن المجمع، تواصلوا معنا عبر:</p>
-    <p class="contact-line"><strong>العنوان</strong> <span class="todo">[الوردية ]</span></p>
-  </div>
-</section>
-
-<footer class="footer">
-  <p>مجمع جواهر الوردية · مشروع قيد الإنشاء</p>
-  <small>جميع الصور التوضيحية قابلة للتغيير بعد اعتماد التصاميم النهائية.</small>
-</footer>
-
-<div class="lightbox" id="lb" onclick="closeLb(event)">
-  <button class="lb-close" aria-label="إغلاق" onclick="closeLb(event,true)">×</button>
-  <button class="lb-nav lb-prev" aria-label="السابق" onclick="stepLb(-1,event)">›</button>
-  <img id="lb-img" alt="">
-  <button class="lb-nav lb-next" aria-label="التالي" onclick="stepLb(1,event)">‹</button>
-  <p id="lb-cap"></p>
+<section id="faq" class="section alt site-part">
+<div class="section-head reveal"><p class="eyebrow">أسئلة متكررة</p><h2>إجابات تساعدكم قبل التواصل</h2><p>فتحوا السؤال حتى تظهر الإجابة.</p></div>
+<div class="faq-list reveal">
+<div class="faq"><button type="button" aria-expanded="false"><span>هل الصور المعروضة صور حقيقية للمشروع؟</span><span>＋</span></button><div class="faq-answer"><div><p>الصور في معرض التصاميم هي تصورات توضيحية. أما صور تقدم العمل الحقيقية فسيُشار إليها بوضوح مع تاريخ التصوير عند إضافتها.</p></div></div></div>
+<div class="faq"><button type="button" aria-expanded="false"><span>ما طرق التسديد المتاحة؟</span><span>＋</span></button><div class="faq-answer"><div><p>تتوفر طريقة التسديد نقداً أو على دفعات. للحصول على الشروط والتفاصيل المعتمدة، يرجى التواصل مع إدارة المشروع.</p></div></div></div>
+<div class="faq"><button type="button" aria-expanded="false"><span>كيف أتابع تقدم العمل؟</span><span>＋</span></button><div class="faq-answer"><div><p>يمكن متابعة قسم تقدم العمل في هذا الموقع، حيث تُضاف صور الموقع وتحديثات المراحل بعد اعتمادها.</p></div></div></div>
+<div class="faq"><button type="button" aria-expanded="false"><span>أين أستفسر عن تفاصيل الوحدات؟</span><span>＋</span></button><div class="faq-answer"><div><p>يمكن التواصل مباشرة مع إدارة المشروع للحصول على المعلومات المعتمدة عن الوحدات والمساحات والأسعار والتوافر.</p></div></div></div>
 </div>
+</section>
 
+<section id="contact" class="section site-part">
+<div class="section-head reveal"><p class="eyebrow">تواصل معنا</p><h2>خلّونا نجاوب عن استفساراتكم</h2><p>للحصول على تفاصيل الوحدات والأسعار والتوافر، تواصلوا مع إدارة المشروع.</p></div>
+<div class="contact-box reveal"><p>العنوان: <span class="todo">يُستكمل العنوان الرسمي قبل النشر</span></p><p class="contact-line">الهاتف ووسائل التواصل: <span class="todo">تُضاف البيانات الرسمية</span></p></div>
+</section>
+</main>
+<footer class="footer"><p>مجمع جواهر الوردية · مشروع قيد الإنشاء</p><small>جميع الصور التوضيحية قابلة للتغيير بعد اعتماد التصاميم النهائية.</small></footer>
+<div class="lightbox" id="lb" onclick="closeLb(event)"><button class="lb-close" aria-label="إغلاق" onclick="closeLb(event,true)">×</button><button class="lb-nav lb-prev" aria-label="السابق" onclick="stepLb(-1,event)">›</button><img id="lb-img" alt=""><button class="lb-nav lb-next" aria-label="التالي" onclick="stepLb(1,event)">‹</button><p id="lb-cap"></p></div>
 <script src="assets/app.js"></script>
-</body>
-</html>
+</body></html>
