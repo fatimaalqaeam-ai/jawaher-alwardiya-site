@@ -36,6 +36,16 @@ const io = new IntersectionObserver(entries => {
 }, { threshold: 0.15 });
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
+// تبويب الموقع / خطة النشر
+function showTab(name) {
+  const isPlan = name === 'plan';
+  document.getElementById('plan').classList.toggle('hidden', !isPlan);
+  document.querySelectorAll('.site-part').forEach(s => s.classList.toggle('hidden', isPlan));
+  document.querySelectorAll('.tabbtn').forEach(b => b.classList.toggle('on', b.dataset.tab === name));
+  document.getElementById('nav').classList.remove('open');
+  window.scrollTo({ top: document.querySelector('.tabbar').offsetTop - 80, behavior: 'smooth' });
+}
+
 // إغلاق قائمة الموبايل عند اختيار رابط
 document.querySelectorAll('.nav a').forEach(a => a.addEventListener('click', () => {
   document.getElementById('nav').classList.remove('open');

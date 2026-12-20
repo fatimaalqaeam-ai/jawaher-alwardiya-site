@@ -22,7 +22,7 @@
     <a href="#progress">تقدم العمل</a>
     <a href="#gallery">التصاميم</a>
     <a href="#contact">تواصل</a>
-    <a href="owner.html">خطة النشر والتصوير</a>
+    <a href="#plan" onclick="showTab('plan');return false;">خطة النشر والتصوير</a>
   </nav>
   <button class="burger" aria-label="القائمة" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
 </header>
@@ -38,7 +38,38 @@
   <p class="hero-note">الصور في هذا الموقع تصاميم توضيحية، وصور التقدم تُحدَّث أسبوعياً.</p>
 </section>
 
-<section id="about" class="section">
+<div class="tabbar" role="tablist">
+  <button class="tabbtn on" role="tab" data-tab="site" onclick="showTab('site')">الموقع</button>
+  <button class="tabbtn" role="tab" data-tab="plan" onclick="showTab('plan')">خطة النشر والتصوير</button>
+</div>
+
+<section id="plan" class="section plan-section hidden" role="tabpanel">
+  <div class="section-head">
+    <p class="eyebrow">خطة النشر</p>
+    <h2>ثلاث خطوات بسيطة</h2>
+  </div>
+  <div class="steps">
+    <div class="step"><h3>انشر</h3><ul><li>بوست واحد بالأسبوع على الأقل</li><li>ريلز واحد كل أسبوعين</li><li>ستوري يومياً عن تقدم العمل</li></ul></div>
+    <div class="step"><h3>وثّق</h3><ul><li>صور من نفس الزوايا كل أسبوع</li><li>كل صورة مكتوب عليها: حقيقية أو توضيحية</li></ul></div>
+    <div class="step"><h3>تابع</h3><ul><li>مراجعة شهرية للمشاهدات والتواصل</li><li>تحديث الموقع بصور التقدم</li></ul></div>
+  </div>
+  <div class="chan">
+    <span>إنستغرام</span><span>تيك توك</span><span>فيسبوك</span><span>خرائط جوجل</span><span>الموقع الإلكتروني</span>
+  </div>
+
+  <div class="section-head" style="margin-top:70px">
+    <p class="eyebrow">التصوير الشهري</p>
+    <h2>خطة يناير 2027</h2>
+  </div>
+  <div class="weeks">
+    <div class="week-card"><b>الأسبوع 1</b><h3>خط الأساس</h3><p>تحديد نقاط التصوير الثابتة، وصور أساس لكل منطقة.</p></div>
+    <div class="week-card"><b>الأسبوع 2</b><h3>متابعة الهيكل</h3><p>صور من نفس النقاط، وفيديو قصير لتقدم العمل.</p></div>
+    <div class="week-card"><b>الأسبوع 3</b><h3>الواجهات</h3><p>صور الواجهات والبوابات، ومقارنة مع الأسبوع الأول.</p></div>
+    <div class="week-card"><b>الأسبوع 4</b><h3>المراجعة</h3><p>ترتيب صور الشهر، ومراجعة الإدارة، وتحديث الجدول.</p></div>
+  </div>
+</section>
+
+<section id="about" class="section site-part">
   <div class="section-head">
     <p class="eyebrow">عن المجمع</p>
     <h2>مكان يُبنى بعناية</h2>
@@ -51,7 +82,7 @@
   <p class="note">التفاصيل النهائية للمساحات والمرافق تُعلن عند اكتمال المراحل الرسمية.</p>
 </section>
 
-<section id="progress" class="section alt">
+<section id="progress" class="section alt site-part">
   <div class="section-head">
     <p class="eyebrow">تقدم العمل</p>
     <h2>من الأساس إلى التشطيب</h2>
@@ -70,7 +101,7 @@
   <p class="note">هذه المساحات للصور الحقيقية من الموقع، وتُضاف أسبوعياً.</p>
 </section>
 
-<section id="gallery" class="section">
+<section id="gallery" class="section site-part">
   <div class="section-head">
     <p class="eyebrow">التصاميم</p>
     <h2>تصورات توضيحية للمجمع</h2>
@@ -85,7 +116,7 @@
   </div>
 </section>
 
-<section id="contact" class="section alt">
+<section id="contact" class="section alt site-part">
   <div class="section-head">
     <p class="eyebrow">تواصل</p>
     <h2>نسعد بتواصلكم</h2>

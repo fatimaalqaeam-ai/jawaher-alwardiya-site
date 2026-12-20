@@ -96,6 +96,24 @@ a{color:inherit}
 .lb-prev{right:20px}
 .lb-next{left:20px}
 
+/* تبويب الموقع / خطة النشر */
+.hidden{display:none!important}
+.tabbar{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:30px 6vw 0;background:var(--cream)}
+.tabbtn{border:1px solid var(--green);background:transparent;color:var(--green);padding:12px 26px;border-radius:30px;cursor:pointer;font-family:'Tajawal',sans-serif;font-size:17px;transition:.25s}
+.tabbtn.on,.tabbtn:hover{background:var(--green);color:var(--cream)}
+.plan-section{background:var(--sand)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.step{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px}
+.step h3{font-family:'Almahdi',serif;font-size:28px;color:var(--green);margin-bottom:8px}
+.step ul{padding-right:20px}
+.chan{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.chan span{background:#fff;border:1px solid var(--line);border-radius:30px;padding:10px 20px;font-size:16px}
+.weeks{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.week-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}
+.week-card b{display:inline-block;background:var(--green);color:var(--cream);font-size:14px;padding:3px 12px;border-radius:20px;font-weight:normal}
+.week-card h3{font-family:'Almahdi',serif;font-size:24px;color:var(--green);margin:10px 0 6px}
+.week-card p{color:#5a4a3a}
+
 /* ظهور عند التمرير */
 .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s,transform .7s}
 .reveal.in{opacity:1;transform:none}
