@@ -17,3 +17,5 @@ document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>do
 document.querySelectorAll('.faq button').forEach(btn=>btn.addEventListener('click',()=>{const item=btn.closest('.faq');const was=item.classList.contains('open');document.querySelectorAll('.faq').forEach(f=>{f.classList.remove('open');f.querySelector('button').setAttribute('aria-expanded','false')});if(!was){item.classList.add('open');btn.setAttribute('aria-expanded','true')}}));
 function setActiveNav(){const y=scrollY+150;document.querySelectorAll('.nav a[href^="#"]').forEach(a=>{const target=document.querySelector(a.getAttribute('href'));if(target&&target.offsetTop<=y&&target.offsetTop+target.offsetHeight>y)a.classList.add('active');else a.classList.remove('active')})}
 onScroll();
+
+document.querySelectorAll('.gallery-filters button').forEach(button=>button.addEventListener('click',()=>{const filter=button.dataset.filter;document.querySelectorAll('.gallery-filters button').forEach(b=>b.classList.toggle('active',b===button));document.querySelectorAll('.g-item').forEach(item=>item.classList.toggle('is-hidden',filter!=='all'&&item.dataset.kind!==filter));}));
