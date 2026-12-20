@@ -1,52 +1,19 @@
-// عرض الصور المكبّرة
-const items = [...document.querySelectorAll('.g-item img')];
-let cur = 0;
-const lb = document.getElementById('lb');
-const lbImg = document.getElementById('lb-img');
-const lbCap = document.getElementById('lb-cap');
-
-function showLb(i) {
-  cur = (i + items.length) % items.length;
-  lbImg.src = items[cur].src;
-  lbImg.alt = items[cur].alt;
-  lbCap.textContent = items[cur].closest('.g-item').querySelector('figcaption').textContent;
-}
-function openLb(i) { showLb(i); lb.classList.add('open'); }
-function closeLb(e, force) {
-  if (force || e.target === lb) lb.classList.remove('open');
-}
-function stepLb(d, e) { e.stopPropagation(); showLb(cur + d); }
-
-document.addEventListener('keydown', e => {
-  if (!lb.classList.contains('open')) return;
-  if (e.key === 'Escape') lb.classList.remove('open');
-  if (e.key === 'ArrowRight') showLb(cur - 1);
-  if (e.key === 'ArrowLeft') showLb(cur + 1);
-});
-
-// ظل الهيدر عند التمرير
-const header = document.querySelector('.site-header');
-window.addEventListener('scroll', () => {
-  header.classList.toggle('scrolled', window.scrollY > 20);
-});
-
-// إظهار الأقسام عند الوصول لها
-const io = new IntersectionObserver(entries => {
-  entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
-}, { threshold: 0.15 });
-document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-
-// تبويب الموقع / خطة النشر
-function showTab(name) {
-  const isPlan = name === 'plan';
-  document.getElementById('plan').classList.toggle('hidden', !isPlan);
-  document.querySelectorAll('.site-part').forEach(s => s.classList.toggle('hidden', isPlan));
-  document.querySelectorAll('.tabbtn').forEach(b => b.classList.toggle('on', b.dataset.tab === name));
-  document.getElementById('nav').classList.remove('open');
-  window.scrollTo({ top: document.querySelector('.tabbar').offsetTop - 80, behavior: 'smooth' });
-}
-
-// إغلاق قائمة الموبايل عند اختيار رابط
-document.querySelectorAll('.nav a').forEach(a => a.addEventListener('click', () => {
-  document.getElementById('nav').classList.remove('open');
-}));
+// معرض الصور مع دعم لوحة المفاتيح
+const items=[...document.querySelectorAll('.g-item img')];let cur=0;
+const lb=document.getElementById('lb'),lbImg=document.getElementById('lb-img'),lbCap=document.getElementById('lb-cap');
+function showLb(i){cur=(i+items.length)%items.length;lbImg.src=items[cur].src;lbImg.alt=items[cur].alt;lbCap.textContent=items[cur].closest('.g-item').querySelector('figcaption').textContent}
+function openLb(i){showLb(i);lb.classList.add('open');document.body.style.overflow='hidden'}
+function closeLb(e,force){if(force||e.target===lb){lb.classList.remove('open');document.body.style.overflow=''}}
+function stepLb(d,e){e.stopPropagation();showLb(cur+d)}
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')closeLb(null,true);if(e.key==='ArrowRight')showLb(cur-1);if(e.key==='ArrowLeft')showLb(cur+1)});
+const header=document.querySelector('.site-header');
+const progress=document.querySelector('.progress-indicator');
+function onScroll(){header.classList.toggle('scrolled',scrollY>20);const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+'%';setActiveNav()}
+window.addEventListener('scroll',onScroll,{passive:true});
+const revealIO=new IntersectionObserver(entries=>entries.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');revealIO.unobserve(en.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>revealIO.observe(el));
+function showTab(name){const plan=name==='plan';document.getElementById('plan').classList.toggle('hidden',!plan);document.querySelectorAll('.site-part').forEach(s=>s.classList.toggle('hidden',plan));document.querySelectorAll('.tabbtn').forEach(b=>b.classList.toggle('on',b.dataset.tab===name));document.getElementById('nav').classList.remove('open');window.scrollTo({top:document.querySelector('.tabbar').offsetTop-75,behavior:'smooth'})}
+document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+document.querySelectorAll('.faq button').forEach(btn=>btn.addEventListener('click',()=>{const item=btn.closest('.faq');const was=item.classList.contains('open');document.querySelectorAll('.faq').forEach(f=>{f.classList.remove('open');f.querySelector('button').setAttribute('aria-expanded','false')});if(!was){item.classList.add('open');btn.setAttribute('aria-expanded','true')}}));
+function setActiveNav(){const y=scrollY+150;document.querySelectorAll('.nav a[href^="#"]').forEach(a=>{const target=document.querySelector(a.getAttribute('href'));if(target&&target.offsetTop<=y&&target.offsetTop+target.offsetHeight>y)a.classList.add('active');else a.classList.remove('active')})}
+onScroll();
