@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مجمع جواهر الوردية — قيد الإنشاء</title>
+<meta name="description" content="مجمع جواهر الوردية السكني، مشروع قيد الإنشاء. تابعوا تقدم العمل والتصاميم التوضيحية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <a class="brand" href="#top" aria-label="جواهر الوردية">
+    <img class="logo" src="assets/brand/logo.png" alt="" aria-hidden="true">
+    <span class="brand-text"><b>JAWAHER</b><small>AL-WARDIYA</small></span>
+  </a>
+  <nav class="nav" id="nav">
+    <a href="#about">عن المجمع</a>
+    <a href="#progress">تقدم العمل</a>
+    <a href="#gallery">التصاميم</a>
+    <a href="#contact">تواصل</a>
+  </nav>
+  <button class="burger" aria-label="القائمة" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+</header>
+
+<section class="hero">
+  <div class="hero-bg" style="background-image:url('assets/renders/r1.jpg')"></div>
+  <div class="hero-content">
+    <p class="eyebrow">مشروع قيد الإنشاء</p>
+    <h1>جواهر <span>الوردية</span></h1>
+    <p class="lead">مجمع سكني يجمع الهدوء والتفاصيل المدروسة، ونتابع معكم تقدم العمل خطوة بخطوة.</p>
+    <a class="btn" href="#progress">تابعوا تقدم العمل</a>
+  </div>
+  <p class="hero-note">الصور في هذا الموقع تصاميم توضيحية، وصور التقدم تُحدَّث أسبوعياً.</p>
+</section>
+
+<section id="about" class="section">
+  <div class="section-head">
+    <p class="eyebrow">عن المجمع</p>
+    <h2>مكان يُبنى بعناية</h2>
+  </div>
+  <div class="cards">
+    <article class="card reveal"><span class="num">01</span><h3>تصميم معماري حديث</h3><p>واجهات بيضاء وكريمية، وخطوط نظيفة تعكس الهدوء والخصوصية.</p></article>
+    <article class="card reveal"><span class="num">02</span><h3>مساحات خضراء</h3><p>حدائق ونباتات مختارة تحيط بالمداخل والممرات، وتعطي كل بيت طابعه.</p></article>
+    <article class="card reveal"><span class="num">03</span><h3>مرافق للعائلة</h3><p>ملاعب ومساحات للأطفال وأماكن للتجمع، قريبة من البيوت.</p></article>
+  </div>
+  <p class="note">التفاصيل النهائية للمساحات والمرافق تُعلن عند اكتمال المراحل الرسمية.</p>
+</section>
+
+<section id="progress" class="section alt">
+  <div class="section-head">
+    <p class="eyebrow">تقدم العمل</p>
+    <h2>من الأساس إلى التشطيب</h2>
+  </div>
+  <div class="timeline">
+    <div class="tl-step"><span class="dot"></span><h3>الأساسات والهيكل</h3><p>صب الأساسات ورفع الأعمدة والجدران.</p><span class="status s-now">جاري العمل</span></div>
+    <div class="tl-step"><span class="dot"></span><h3>الواجهات والتشطيب</h3><p>الجدران الخارجية والنوافذ والبوابات.</p><span class="status s-next">قادم</span></div>
+    <div class="tl-step"><span class="dot"></span><h3>البنية التحتية</h3><p>الشوارع والأرصفة والإنارة والتصريف.</p><span class="status s-next">قادم</span></div>
+    <div class="tl-step"><span class="dot"></span><h3>الحدائق والمرافق</h3><p>المسطحات الخضراء والملاعب ومداخل المجمع.</p><span class="status s-next">قادم</span></div>
+  </div>
+  <div class="real-photos">
+    <div class="photo-slot"><span>صورة من الموقع · الأسبوع الحالي</span></div>
+    <div class="photo-slot"><span>صورة من الموقع · مقارنة مع الأسبوع السابق</span></div>
+    <div class="photo-slot"><span>صورة من الموقع · الواجهات</span></div>
+  </div>
+  <p class="note">هذه المساحات للصور الحقيقية من الموقع، وتُضاف أسبوعياً.</p>
+</section>
+
+<section id="gallery" class="section">
+  <div class="section-head">
+    <p class="eyebrow">التصاميم</p>
+    <h2>تصورات توضيحية للمجمع</h2>
+  </div>
+  <div class="gallery">
+    <figure class="g-item" onclick="openLb(0)"><img src="assets/renders/r1.jpg" alt="تصور توضيحي لشارع المجمع"><figcaption>تصور توضيحي · الشارع الرئيسي</figcaption></figure>
+    <figure class="g-item" onclick="openLb(1)"><img src="assets/renders/r2.jpg" alt="تصور توضيحي للشارع في الصباح"><figcaption>تصور توضيحي · صباحاً</figcaption></figure>
+    <figure class="g-item" onclick="openLb(2)"><img src="assets/renders/r3.jpg" alt="تصور توضيحي للمرافق"><figcaption>تصور توضيحي · المرافق</figcaption></figure>
+    <figure class="g-item" onclick="openLb(3)"><img src="assets/renders/r4.jpg" alt="تصور توضيحي للواجهات"><figcaption>تصور توضيحي · الواجهات</figcaption></figure>
+    <figure class="g-item" onclick="openLb(4)"><img src="assets/renders/r5.jpg" alt="تصور توضيحي لمدخل بيت"><figcaption>تصور توضيحي · تفاصيل المدخل</figcaption></figure>
+    <figure class="g-item" onclick="openLb(5)"><img src="assets/renders/r6.jpg" alt="تصور توضيحي لسطح بيت"><figcaption>تصور توضيحي · السطح</figcaption></figure>
+  </div>
+</section>
+
+<section id="contact" class="section alt">
+  <div class="section-head">
+    <p class="eyebrow">تواصل</p>
+    <h2>نسعد بتواصلكم</h2>
+  </div>
+  <div class="contact-box">
+    <p>للاستفسار عن المجمع، تواصلوا معنا عبر:</p>
+    <p class="contact-line"><strong>الهاتف:</strong> <span class="todo">[رقم التواصل]</span></p>
+    <p class="contact-line"><strong>البريد:</strong> <span class="todo">[البريد الإلكتروني]</span></p>
+    <p class="contact-line"><strong>العنوان:</strong> <span class="todo">[عنوان المجمع]</span></p>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>مجمع جواهر الوردية · مشروع قيد الإنشاء</p>
+  <small>جميع الصور التوضيحية قابلة للتغيير بعد اعتماد التصاميم النهائية.</small>
+</footer>
+
+<div class="lightbox" id="lb" onclick="closeLb(event)">
+  <button class="lb-close" aria-label="إغلاق" onclick="closeLb(event,true)">×</button>
+  <button class="lb-nav lb-prev" aria-label="السابق" onclick="stepLb(-1,event)">›</button>
+  <img id="lb-img" alt="">
+  <button class="lb-nav lb-next" aria-label="التالي" onclick="stepLb(1,event)">‹</button>
+  <p id="lb-cap"></p>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
