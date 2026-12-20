@@ -18,13 +18,10 @@
 <a href="owner.html" class="plan-link">خطة العمل</a>
 </nav><button class="burger" aria-label="فتح القائمة" aria-controls="nav" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
 </header>
-<section class="hero">
-<div class="hero-bg" style="background-image:url('assets/renders/r1.jpg')"></div>
-<div class="hero-content"><p class="eyebrow">مشروع سكني · قيد الإنشاء</p><h1>جواهر <span>الوردية</span></h1>
-<p class="lead">مو مجرد بيت… مساحة تنبني حتى تصير جزءاً من حكايتكم. تعرّفوا على المشروع، وشاهدوا تفاصيله ومراحل تقدمه.</p>
-<a class="btn" href="#about">اكتشفوا المجمع</a><a class="btn secondary" href="#gallery">شاهدوا التصاميم</a></div>
-<a class="scroll-cue" href="#about"><i></i> اكتشف المزيد</a>
-<p class="hero-note">الصور المعروضة تصاميم توضيحية، ويُشار بوضوح إلى صور التقدم الحقيقية عند إضافتها.</p>
+<section class="hero luxury-hero">
+<div class="hero-bg"></div><div class="hero-overlay"></div>
+<div class="hero-content"><p class="eyebrow">JAWAHER ALWARDIYA · RESIDENTIAL COMPLEX</p><h1>مساحة للحياة،<br><em>ومكان للانتماء.</em></h1><p class="lead">هنا تبدأ حكاية يومية مختلفة؛ بين تفاصيل معمارية هادئة ومساحات صُممت لتكون أقرب إلى احتياجات العائلة.</p><div class="hero-actions"><a class="btn" href="#masterplan">اكتشف المجمع <span>↙</span></a><a class="hero-text-link" href="#gallery">شاهد التصاميم ←</a></div></div>
+<div class="hero-side-note">01 — BEYOND A HOME</div><a class="scroll-cue" href="#about">تابع الرحلة <span></span></a><div class="hero-caption">JAWAHER ALWARDIYA RESIDENTIAL COMPLEX</div>
 </section>
 
 <div class="tabbar" role="tablist" aria-label="اختيار محتوى الموقع">
@@ -40,6 +37,10 @@
 </section>
 
 <main id="site-content">
+<section id="masterplan" class="master-section">
+<div class="master-copy"><p class="eyebrow">02 — MASTERPLAN</p><h2>صورة أكبر،<br><em>وتفاصيل أقرب.</em></h2><p>استكشفوا التكوين العام للمجمع من الأعلى، وتعرّفوا على توزيع البيوت والطرق والمساحات المفتوحة كما تظهر في التصاميم التوضيحية.</p><a href="#gallery" class="under-link">استكشفوا المشاهد <span>↙</span></a></div>
+<div class="master-visual"><img src="assets/renders/r1.jpg" alt="منظور جوي توضيحي للمخطط العام لمجمع جواهر الوردية"><span>MASTERPLAN / ARCHITECTURAL VISUALIZATION</span></div>
+</section>
 <section id="about" class="section site-part">
 <div class="intro-grid"><div class="reveal"><p class="eyebrow">عن جواهر الوردية</p><div class="section-head"><h2>تفاصيل تنبني حتى تصنع فرقاً</h2><p>نقدّم لكم نظرة أوضح على المشروع من خلال تصاميمه ومراحله، مع متابعة مستمرة لما يتحقق على أرض الواقع.</p></div>
 <div class="feature-list"><div class="feature"><span class="feature-mark">01</span><div><b>رؤية معمارية متناسقة</b><p>واجهات بخطوط هادئة وألوان كريمية ورمليّة.</p></div></div><div class="feature"><span class="feature-mark">02</span><div><b>تفاصيل تهم العائلة</b><p>عرض واضح للمداخل والفراغات والتصاميم المحيطة.</p></div></div><div class="feature"><span class="feature-mark">03</span><div><b>متابعة شفافة</b><p>فصل واضح بين الصور التوضيحية وصور تقدم العمل الحقيقية.</p></div></div></div></div>
@@ -69,8 +70,9 @@
 </section>
 
 <section id="gallery" class="section site-part">
-<div class="section-head reveal"><p class="eyebrow">معرض التصاميم</p><h2>شاهدوا المشروع من زوايا مختلفة</h2><p>اضغطوا على أي صورة لتكبيرها، ويمكنكم التنقل بين المشاهد.</p></div>
-<div class="gallery"><figure class="g-item reveal" onclick="openLb(0)"><img src="assets/renders/r1.jpg" alt="تصور توضيحي للشارع الرئيسي"><figcaption>الشارع الرئيسي</figcaption></figure><figure class="g-item reveal" onclick="openLb(1)"><img src="assets/renders/r2.jpg" alt="تصور توضيحي للشارع صباحاً"><figcaption>المشهد الصباحي</figcaption></figure><figure class="g-item reveal" onclick="openLb(2)"><img src="assets/renders/r3.jpg" alt="تصور توضيحي للمرافق"><figcaption>المرافق والمساحات</figcaption></figure><figure class="g-item reveal" onclick="openLb(3)"><img src="assets/renders/r4.jpg" alt="تصور توضيحي للواجهات"><figcaption>الواجهات الخارجية</figcaption></figure><figure class="g-item reveal" onclick="openLb(4)"><img src="assets/renders/r5.jpg" alt="تصور توضيحي لمدخل بيت"><figcaption>تفاصيل المدخل</figcaption></figure><figure class="g-item reveal" onclick="openLb(5)"><img src="assets/renders/r6.jpg" alt="تصور توضيحي لسطح بيت"><figcaption>مساحة السطح</figcaption></figure></div>
+<div class="section-head reveal"><p class="eyebrow">05 — VISUAL JOURNEY</p><h2>شاهدوا جواهر من زوايا مختلفة</h2><p>اختاروا نوع المشهد، واضغطوا على أي صورة لتكبيرها والتنقل بين التفاصيل.</p></div>
+<div class="gallery-filters"><button class="active" data-filter="all">الكل</button><button data-filter="aerial">من الأعلى</button><button data-filter="architecture">العمارة</button><button data-filter="details">التفاصيل</button></div>
+<div class="gallery"><figure class="g-item reveal" data-kind="aerial" onclick="openLb(0)"><img src="assets/renders/r1.jpg" alt="تصور توضيحي للشارع الرئيسي"><figcaption>الشارع الرئيسي</figcaption></figure><figure class="g-item reveal" data-kind="architecture" onclick="openLb(1)"><img src="assets/renders/r2.jpg" alt="تصور توضيحي للشارع صباحاً"><figcaption>المشهد الصباحي</figcaption></figure><figure class="g-item reveal" data-kind="details" onclick="openLb(2)"><img src="assets/renders/r3.jpg" alt="تصور توضيحي للمرافق"><figcaption>المرافق والمساحات</figcaption></figure><figure class="g-item reveal" data-kind="architecture" onclick="openLb(3)"><img src="assets/renders/r4.jpg" alt="تصور توضيحي للواجهات"><figcaption>الواجهات الخارجية</figcaption></figure><figure class="g-item reveal" data-kind="details" onclick="openLb(4)"><img src="assets/renders/r5.jpg" alt="تصور توضيحي لمدخل بيت"><figcaption>تفاصيل المدخل</figcaption></figure><figure class="g-item reveal" data-kind="aerial" onclick="openLb(5)"><img src="assets/renders/r6.jpg" alt="تصور توضيحي لسطح بيت"><figcaption>مساحة السطح</figcaption></figure></div>
 </section>
 
 <section id="faq" class="section alt site-part">
